@@ -6,3 +6,10 @@ IP : 172.30.30.136
 
 ![image](https://github.com/habibmarzuqi/Atom/assets/23160852/f8920dfe-df82-4a3b-aa0f-ad8ea2e8878f)
 
+
+Atom berjalan di docker, caranya 
+1. docker ps -a
+2. Jika Anda ingin memasuki salah satu kontainer yang sedang berjalan, Anda dapat menggunakan perintah docker exec -it <nama_kontainer> /bin/bash, di mana <nama_kontainer>
+
+![image](https://github.com/habibmarzuqi/Atom/assets/23160852/929f1c9a-9fd3-45c0-8d2c-72c77df872b3)
+ 
