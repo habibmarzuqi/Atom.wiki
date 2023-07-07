@@ -16,3 +16,6 @@ Try 'chmod --help' for more information.
 (base) root@atompreservasi:/home# cd /
 (base) root@atompreservasi:/# chmod 777 /home/jatnikonm/atom
 (base) root@atompreservasi:/#
+
+![image](https://github.com/habibmarzuqi/Atom/assets/23160852/4f0edbbc-31c5-4c6f-9cd1-41670da8b0b8)
+
