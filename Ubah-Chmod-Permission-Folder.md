@@ -1,0 +1,18 @@
+(base) root@atompreservasi:/home/habib# cd jatnikonm
+bash: cd: jatnikonm: No such file or directory
+(base) root@atompreservasi:/home/habib# ls
+(base) root@atompreservasi:/home/habib# ..
+..: command not found
+(base) root@atompreservasi:/home/habib# cd /home
+(base) root@atompreservasi:/home# ls
+archivematica  habib  jatnikonm  preservasi
+(base) root@atompreservasi:/home# chmod 777 /jatnikonm
+chmod: cannot access '/jatnikonm': No such file or directory
+(base) root@atompreservasi:/home# cd jatnikonm
+(base) root@atompreservasi:/home/jatnikonm# chmod 777
+chmod: missing operand after ‘777’
+Try 'chmod --help' for more information.
+(base) root@atompreservasi:/home/jatnikonm# cd /home
+(base) root@atompreservasi:/home# cd /
+(base) root@atompreservasi:/# chmod 777 /home/jatnikonm/atom
+(base) root@atompreservasi:/#
