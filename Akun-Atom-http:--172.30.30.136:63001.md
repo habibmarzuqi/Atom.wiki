@@ -9,7 +9,7 @@ IP : 172.30.30.136
 
 Atom berjalan di docker, caranya 
 1. docker ps -a
-2. Jika Anda ingin memasuki salah satu kontainer yang sedang berjalan, Anda dapat menggunakan perintah docker exec -it c4c5488216f8 ls
+2. Jika Anda ingin memasuki salah satu kontainer yang sedang berjalan masukkan id container, Anda dapat menggunakan perintah docker exec -it c4c5488216f8 ls
 ![image](https://github.com/habibmarzuqi/Atom/assets/23160852/8813aae3-4ae3-4cb4-821c-3cfebbfe33f1)
 
 
