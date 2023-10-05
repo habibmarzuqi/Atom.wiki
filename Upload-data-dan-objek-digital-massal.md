@@ -7,8 +7,9 @@ ini perintahnya ya
 ![image](https://github.com/habibmarzuqi/Atom/assets/23160852/ee2bd81e-e737-49b3-831e-6f995d6c38f0)
 
 3. import daftar inventaris dalam format csv
-=========================================
-docker exec -it 6d533785c8ee php symfony csv:import /atom/src/csv-import/IPPHOS_ATOM_IDENTIFIER.csv --source-name=ipphos
+
+
+`docker exec -it 6d533785c8ee php symfony csv:import /atom/src/csv-import/IPPHOS_ATOM_IDENTIFIER.csv --source-name=ipphos`
 
 ![image](https://github.com/habibmarzuqi/Atom/assets/23160852/5874fdad-8a05-4962-9142-b47e367206f1)
 
