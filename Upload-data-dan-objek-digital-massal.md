@@ -3,6 +3,7 @@ ini perintahnya ya
 2. copy dari home/habib ke csv-import
 
 `docker cp /home/habib/IPPHOS_ATOM_IDENTIFIER.csv 6d533785c8ee:/atom/src/csv-import`
+
 ![image](https://github.com/habibmarzuqi/Atom/assets/23160852/ee2bd81e-e737-49b3-831e-6f995d6c38f0)
 
 3. import daftar inventaris dalam format csv
