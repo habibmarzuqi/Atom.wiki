@@ -20,12 +20,21 @@ ini perintahnya ya
 
 ![image](https://github.com/habibmarzuqi/Atom/assets/23160852/d248292e-a527-4f1f-a51e-9390a595a546)
 
-memeriksa pasangan antara lokasi objek digital dan nama file 
-==============================================================
-`docker exec -it 6d533785c8ee php symfony csv:digital-object-path-check --csv-column-name="filename" /atom/src/uploads/padi /atom/src/csv_digitalObject/upload.csv`
+6. masukkkan data pasangan filename dan identifier.csv ke home/habib
+7. copy data tersebut ke csv_digitalObject/
 
-upload objek digital secara masal 
-=================================
-`docker exec -it 6d533785c8ee php symfony digitalobject:load --path="/atom/src/uploads/padi/" /atom/src/csv_digitalObject/upload.csv`
+`docker cp /home/habib/IPPHOS_IDENTIFIER_FILENAME.csv 6d533785c8ee:/atom/src/csv_digitalObject`
+![image](https://github.com/habibmarzuqi/Atom/assets/23160852/9e90f0bb-e41d-4cd0-8034-e72c050f309c)
+
+8. Periksa pasangan antara lokasi objek digital dan filename
+
+
+`docker exec -it 6d533785c8ee php symfony csv:digital-object-path-check --csv-column-name="filename" /atom/src/uploads/padi/02ipphos /atom/src/csv_digitalObject/IPPHOS_IDENTIFIER_FILENAME.csv`
+
+![image](https://github.com/habibmarzuqi/Atom/assets/23160852/a97e4825-25e2-4d9a-aa23-60f695c8adbf)
+
+9. Upload csv identifier dan filename
+
+`docker exec -it 6d533785c8ee php symfony digitalobject:load --path="/atom/src/uploads/padi/02ipphos/" /atom/src/csv_digitalObject/IPPHOS_IDENTIFIER_FILENAME_2.csv`
 
 `search populate`
