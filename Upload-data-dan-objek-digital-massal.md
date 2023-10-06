@@ -29,12 +29,18 @@ ini perintahnya ya
 8. Periksa pasangan antara lokasi objek digital dan filename
 
 
-`docker exec -it 6d533785c8ee php symfony csv:digital-object-path-check --csv-column-name="filename" /atom/src/uploads/padi/02ipphos /atom/src/csv_digitalObject/IPPHOS_IDENTIFIER_FILENAME.csv`
+`docker exec -it 6d533785c8ee php symfony csv:digital-object-path-check --csv-column-name="identifier" /atom/src/uploads/padi/02ipphos /atom/src/csv_digitalObject/IPPHOS_IDENTIFIER_FILENAME.csv`
 
 ![image](https://github.com/habibmarzuqi/Atom/assets/23160852/a97e4825-25e2-4d9a-aa23-60f695c8adbf)
+
+
+![image](https://github.com/habibmarzuqi/Atom/assets/23160852/157b4060-ca14-4368-be8a-a0c95f3ba709)
 
 9. Upload csv identifier dan filename
 
 `docker exec -it 6d533785c8ee php symfony digitalobject:load --path="/atom/src/uploads/padi/02ipphos/" /atom/src/csv_digitalObject/IPPHOS_IDENTIFIER_FILENAME_2.csv`
+
+![image](https://github.com/habibmarzuqi/Atom/assets/23160852/e15e2bb4-4bf5-4309-860d-262670eb7dab)
+
 
 `search populate`
