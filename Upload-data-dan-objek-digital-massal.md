@@ -15,6 +15,7 @@ ini perintahnya ya
 
 4. copy file digital ke home/habib ( copy biasa )
 5. copy file digital dari home/habib ke /atom/uploads/padi/02ipphos
+
 `docker cp /home/habib/02ipphos/. 6d533785c8ee:/atom/src/uploads/padi/02ipphos`
 
 ![image](https://github.com/habibmarzuqi/Atom/assets/23160852/d248292e-a527-4f1f-a51e-9390a595a546)
