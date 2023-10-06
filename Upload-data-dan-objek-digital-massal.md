@@ -42,5 +42,11 @@ ini perintahnya ya
 
 ![image](https://github.com/habibmarzuqi/Atom/assets/23160852/e15e2bb4-4bf5-4309-860d-262670eb7dab)
 
+10. Indexing
+
+`docker exec -it 6d533785c8ee php symfony search:populate --slug="indonesian-press-photo-service-ipphos"`
+
+![image](https://github.com/habibmarzuqi/Atom/assets/23160852/40a3a608-a3c2-4ec6-8dd7-da8b35737f94)
+
 
 `search populate`
