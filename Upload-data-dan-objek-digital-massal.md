@@ -16,7 +16,8 @@ Pastikan File berupa format csv
 ![image](https://github.com/habibmarzuqi/Atom/assets/23160852/5874fdad-8a05-4962-9142-b47e367206f1)
 #####  Import Objek Digital
 1. copy file digital ke home/habib ( copy biasa )
-2. copy file digital dari home/habib ke /atom/uploads/padi/02ipphos
+2. buat folder di uploads/padi untuk simpan image setiap khazanah `mkdir` 
+3. copy file digital dari home/habib ke /atom/uploads/padi/02ipphos
 
 `docker cp /home/habib/02ipphos/. 6d533785c8ee:/atom/src/uploads/padi/02ipphos`
 
