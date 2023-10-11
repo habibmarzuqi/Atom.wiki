@@ -15,20 +15,20 @@ Pastikan File berupa format csv
 
 ![image](https://github.com/habibmarzuqi/Atom/assets/23160852/5874fdad-8a05-4962-9142-b47e367206f1)
 #####  Import Objek Digital
-4. copy file digital ke home/habib ( copy biasa )
-5. copy file digital dari home/habib ke /atom/uploads/padi/02ipphos
+1. copy file digital ke home/habib ( copy biasa )
+2. copy file digital dari home/habib ke /atom/uploads/padi/02ipphos
 
 `docker cp /home/habib/02ipphos/. 6d533785c8ee:/atom/src/uploads/padi/02ipphos`
 
 ![image](https://github.com/habibmarzuqi/Atom/assets/23160852/d248292e-a527-4f1f-a51e-9390a595a546)
 
-6. masukkkan data pasangan filename dan identifier.csv ke home/habib
-7. copy data tersebut ke csv_digitalObject/
+3. masukkkan data pasangan filename dan identifier.csv ke home/habib
+4. copy data tersebut ke csv_digitalObject/
 
 `docker cp /home/habib/IPPHOS_IDENTIFIER_FILENAME.csv 6d533785c8ee:/atom/src/csv_digitalObject`
 ![image](https://github.com/habibmarzuqi/Atom/assets/23160852/9e90f0bb-e41d-4cd0-8034-e72c050f309c)
 
-8. Periksa pasangan antara lokasi objek digital dan filename
+5. Periksa pasangan antara lokasi objek digital dan filename
 
 
 `docker exec -it 6d533785c8ee php symfony csv:digital-object-path-check --csv-column-name="identifier" /atom/src/uploads/padi/02ipphos /atom/src/csv_digitalObject/IPPHOS_IDENTIFIER_FILENAME.csv`
@@ -38,13 +38,13 @@ Pastikan File berupa format csv
 
 ![image](https://github.com/habibmarzuqi/Atom/assets/23160852/157b4060-ca14-4368-be8a-a0c95f3ba709)
 
-9. Upload csv identifier dan filename
+6. Upload csv identifier dan filename
 
 `docker exec -it 6d533785c8ee php symfony digitalobject:load --path="/atom/src/uploads/padi/02ipphos/" /atom/src/csv_digitalObject/IPPHOS_IDENTIFIER_FILENAME_2.csv`
 
 ![image](https://github.com/habibmarzuqi/Atom/assets/23160852/e15e2bb4-4bf5-4309-860d-262670eb7dab)
 
-10. Indexing
+7. Indexing
 
 `docker exec -it 6d533785c8ee php symfony search:populate --slug="indonesian-press-photo-service-ipphos"`
 
