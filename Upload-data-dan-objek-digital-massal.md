@@ -1,4 +1,5 @@
 ini perintahnya ya 
+## Import Metadata Deskripsi
 1. masukkan data csv ke /home/habib ( copy biasa)
 2. copy dari home/habib ke csv-import
 
@@ -12,7 +13,7 @@ ini perintahnya ya
 `docker exec -it 6d533785c8ee php symfony csv:import /atom/src/csv-import/IPPHOS_ATOM_IDENTIFIER.csv --source-name=ipphos`
 
 ![image](https://github.com/habibmarzuqi/Atom/assets/23160852/5874fdad-8a05-4962-9142-b47e367206f1)
-
+## Import Objek Digital
 4. copy file digital ke home/habib ( copy biasa )
 5. copy file digital dari home/habib ke /atom/uploads/padi/02ipphos
 
