@@ -1,3 +1,5 @@
+Klik Edit untuk kopi ke excel vba
+
 `Sub CopyDataFromSheet1ToSheet2()
 
 Dim LastRow1 As Long, LastRow2 As Long
