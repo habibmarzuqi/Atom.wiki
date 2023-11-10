@@ -5,8 +5,7 @@
 `cp Pidato_Presiden_Soekarno_5.csv /atom/csv-import/`
 ![image](https://github.com/habibmarzuqi/Atom/assets/23160852/e033d8b7-150f-41fc-b58d-b6de21f0cdba)
 3. import metadata 
-  
-***
+ 
 a. Masuk ke container id docker atom
 `docker exec -it 1753259878c0 sh`
 ![image](https://github.com/habibmarzuqi/Atom/assets/99158759/dae8bc3a-0a8f-407e-80a7-12cca756160a)
