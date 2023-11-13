@@ -9,3 +9,6 @@
 
 
 https://www.accesstomemory.org/en/docs/2.5/admin-manual/maintenance/populate-search-index/#maintenance-populate-search-index
+
+Lihat Status Elastic search
+`php symfony search:status`
