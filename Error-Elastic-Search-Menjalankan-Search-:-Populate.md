@@ -12,3 +12,4 @@ https://www.accesstomemory.org/en/docs/2.5/admin-manual/maintenance/populate-sea
 
 Lihat Status Elastic search
 `php symfony search:status`
+https://www.accesstomemory.org/en/docs/2.5/admin-manual/maintenance/populate-search-index/
