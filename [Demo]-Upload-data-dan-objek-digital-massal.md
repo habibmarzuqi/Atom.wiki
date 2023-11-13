@@ -30,6 +30,9 @@
 
 ![image](https://github.com/habibmarzuqi/Atom/assets/150328018/5f769929-96a1-4cb8-bdd4-3bfec8476a81)
 
+* Cek Ulang, apabila ada image yg tidak dapat dipasang kan atau tidak ditemukan, buat csv sesuai jumlah yg eror, dan pasangkan ulan
+`php symfony digitalobject:load --link-source --path="/atom/src/uploads/05pidatosoekarno/" /atom/src/csv-digitalObject/PIDATO_SOEKARNO_IDENTIFIER_FILENAME_5_Ulang.csv`
+![image](https://github.com/habibmarzuqi/Atom/assets/150328018/51be6bb3-16ce-4dae-bc64-82b5e5450aef)
 
 
 search populate / indexing <br>
