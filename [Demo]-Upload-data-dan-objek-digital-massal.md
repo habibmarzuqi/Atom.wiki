@@ -1,4 +1,5 @@
 ## # Import Metadata
+aKUN : h4bib21103
 
 1. masukkan data csv ke /home/habib/metadata ( copy biasa)
 2. copy dari home/habib ke csv-import 
