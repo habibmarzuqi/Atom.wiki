@@ -2,5 +2,7 @@ Beberapa kegiatan yang harus di cek terlebih dahulu sebelum import
 1. Cek metadata / identifier ada yang dobel apa engga dengan cara menggunakan pivot dan di filter
 ![image](https://github.com/habibmarzuqi/Atom/assets/99158759/dce5d3e6-acba-47c2-b56f-5e17e3ddfaec)
 
-2. 
+2. Cek identifier dengan nama folder dan file. Dengan cara hapus kata dan filter
+![image](https://github.com/habibmarzuqi/Atom/assets/99158759/38f1d7fb-aacf-48e2-82ac-86d172495a66)
+
 
