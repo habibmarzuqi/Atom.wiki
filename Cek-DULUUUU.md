@@ -6,4 +6,5 @@ Beberapa kegiatan yang harus di cek terlebih dahulu sebelum import
 ![image](https://github.com/habibmarzuqi/Atom/assets/99158759/38f1d7fb-aacf-48e2-82ac-86d172495a66)
 
 3. Pastikan identifier, di file metadata dan file identifer tidak ada spasi ataupun symbol
+![image](https://github.com/habibmarzuqi/Atom/assets/99158759/b4733a2a-bb70-41a3-bb60-f58400532984)
 
