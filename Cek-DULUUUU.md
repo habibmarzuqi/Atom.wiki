@@ -5,4 +5,5 @@ Beberapa kegiatan yang harus di cek terlebih dahulu sebelum import
 2. Cek identifier dengan nama folder dan file. Dengan cara hapus kata dan filter
 ![image](https://github.com/habibmarzuqi/Atom/assets/99158759/38f1d7fb-aacf-48e2-82ac-86d172495a66)
 
+3. Pastikan identifier, di file metadata dan file identifer tidak ada spasi ataupun symbol
 
