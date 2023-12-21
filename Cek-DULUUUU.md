@@ -12,3 +12,9 @@ Menyimpan log hasil perintah yang dijalankan
 
 ![image](https://github.com/habibmarzuqi/Atom/assets/99158759/4284d15d-0e93-41c2-a10b-3de3f754ad2d)
 
+`docker exec -it 634d2b2ff357 php symfony digitalobject:load --path="/atom/src/uploads/padi/07seknegph/" /atom/src/csv_digitalObject/SEKNEG_PH_IDENTIFIER_FILENAME6.csv | tee output1.txt`
+
+lokasi simpan output pada lokasi sekarang
+![image](https://github.com/habibmarzuqi/Atom/assets/99158759/18f94c31-34ed-43bd-81b5-58a68c4e9f76)
+
+
