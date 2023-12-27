@@ -1,4 +1,4 @@
-Beberapa kegiatan yang harus di cek terlebih dahulu sebelum import 
+### Beberapa kegiatan yang harus di cek terlebih dahulu sebelum import 
 1. Cek metadata / identifier ada yang dobel apa engga dengan cara menggunakan pivot dan di filter
 ![image](https://github.com/habibmarzuqi/Atom/assets/99158759/dce5d3e6-acba-47c2-b56f-5e17e3ddfaec)
 
@@ -8,7 +8,7 @@ Beberapa kegiatan yang harus di cek terlebih dahulu sebelum import
 3. Pastikan identifier, di file metadata dan file identifer tidak ada spasi ataupun symbol
 ![image](https://github.com/habibmarzuqi/Atom/assets/99158759/b4733a2a-bb70-41a3-bb60-f58400532984)
 
-Menyimpan log hasil perintah yang dijalankan 
+### Menyimpan log hasil perintah yang dijalankan 
 
 ![image](https://github.com/habibmarzuqi/Atom/assets/99158759/4284d15d-0e93-41c2-a10b-3de3f754ad2d)
 
