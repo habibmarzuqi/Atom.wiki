@@ -8,6 +8,11 @@
 3. Pastikan identifier, di file metadata dan file identifer tidak ada spasi ataupun symbol
 ![image](https://github.com/habibmarzuqi/Atom/assets/99158759/b4733a2a-bb70-41a3-bb60-f58400532984)
 
+4. Pastikan level description sesuai, tidak ada spasi atau huruf besar kecil 
+
+![image](https://github.com/habibmarzuqi/Atom/assets/99158759/366b2bf1-2633-4d61-a975-744361ac6d55)
+
+
 ### Menyimpan log hasil perintah yang dijalankan 
 
 ![image](https://github.com/habibmarzuqi/Atom/assets/99158759/4284d15d-0e93-41c2-a10b-3de3f754ad2d)
