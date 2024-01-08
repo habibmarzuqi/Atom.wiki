@@ -15,3 +15,10 @@
 
 `docker cp /home/habib/logo.png 6d533785c8ee:/atom/src/images`
 6d533785c8ee > id kontainer
+
+==== ubah size by code ===
+ubah di file `_header.php` pada `/atom/apps/qubit/templates`
+![image](https://github.com/habibmarzuqi/Atom/assets/99158759/f5e9a639-45da-4341-af96-53b888bf3b16)
+
+![image](https://github.com/habibmarzuqi/Atom/assets/99158759/1b9cdd9f-5226-4a64-8bf4-df86cb1b0408)
+
