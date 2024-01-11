@@ -38,3 +38,6 @@ aKUN : h4bib21103
 
 search populate / indexing <br>
 ![image](https://github.com/habibmarzuqi/Atom/assets/99158759/af587ff2-88f6-4470-bbd6-a35a583d1ccc)
+
+* jika sudah selalu hapus data
+`php symfony tools:purge --demo`
