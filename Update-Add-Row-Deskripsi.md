@@ -10,9 +10,16 @@ Hasil
 
 ![image](https://github.com/habibmarzuqi/Atom/assets/23160852/f4cffb78-25e2-44fd-b20f-495d121e2b1f)
 
-![image](https://github.com/habibmarzuqi/Atom/assets/23160852/39d06188-b269-4da0-8338-015e46576132)
+Excel Susulan
+
+![image](https://github.com/habibmarzuqi/Atom/assets/23160852/af4123d4-a55f-42f9-a4ca-d2dbf6377a37)
 
 
 ![image](https://github.com/habibmarzuqi/Atom/assets/23160852/d591da12-f868-4fd1-b22f-d9f8baa2bf9b)
+
+
+![image](https://github.com/habibmarzuqi/Atom/assets/23160852/39d06188-b269-4da0-8338-015e46576132)
+
+
 
  `php symfony csv:import  --index --default-parent-slug="publikasi" /atom/src/csv-import/updatetest5lanjutan.csv --source-name=test1 | tee updatetest5row.txt`
