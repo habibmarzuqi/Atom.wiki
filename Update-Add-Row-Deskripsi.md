@@ -23,3 +23,6 @@ Excel Susulan
 
 
  `php symfony csv:import  --index --default-parent-slug="publikasi" /atom/src/csv-import/updatetest5lanjutan.csv --source-name=test1 | tee updatetest5row.txt`
+
+![image](https://github.com/habibmarzuqi/Atom/assets/23160852/27bca4ff-35ee-4dbb-b863-94410689936c)
+
