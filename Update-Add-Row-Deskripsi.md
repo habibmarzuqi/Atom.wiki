@@ -10,3 +10,9 @@ Hasil
 
 ![image](https://github.com/habibmarzuqi/Atom/assets/23160852/f4cffb78-25e2-44fd-b20f-495d121e2b1f)
 
+![image](https://github.com/habibmarzuqi/Atom/assets/23160852/39d06188-b269-4da0-8338-015e46576132)
+
+
+![image](https://github.com/habibmarzuqi/Atom/assets/23160852/d591da12-f868-4fd1-b22f-d9f8baa2bf9b)
+
+ `php symfony csv:import  --index --default-parent-slug="publikasi" /atom/src/csv-import/updatetest5lanjutan.csv --source-name=test1 | tee updatetest5row.txt`
