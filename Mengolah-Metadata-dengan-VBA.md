@@ -1,7 +1,7 @@
 1. Jika tabel berbentuk seperti 
 ![image](https://github.com/habibmarzuqi/Atom/assets/99158759/54d71666-006e-41d1-8ba7-01ff82b949fc)
-2. Pertama insert baris jika berkas berbeda dengan sebelumnya
-`Sub AddRowsForNonMatchingCellsInColumnC()
+2. Pertama insert baris jika berkas berbeda dengan sebelumnya <br>
+Sub AddRowsForNonMatchingCellsInColumnC()
     Dim ws As Worksheet
     Set ws = ActiveSheet
     
@@ -14,9 +14,9 @@
             ws.Rows(i).Insert Shift:=xlDown, CopyOrigin:=xlFormatFromLeftOrAbove
         End If
     Next i
-End Sub`
-3. lalu isi kolom yg td baru diisi dengan berkas yg sesuai
-`Sub FillEmptyInColumnDFromColumnC()
+End Sub
+3. lalu isi kolom yg td baru diisi dengan berkas yg sesuai<br>
+Sub FillEmptyInColumnDFromColumnC()
     Dim ws As Worksheet
     Set ws = ActiveSheet
     
@@ -32,4 +32,4 @@ End Sub`
             ws.Cells(i, "D").Value = ws.Cells(i + 1, "C").Value
         End If
     Next i
-End Sub`
+End Sub
