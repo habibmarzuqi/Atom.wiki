@@ -21,3 +21,8 @@
 
 `php symfony csv:import  /home/serversiknjikn1/metadatacovid/covidgabungan.csv --source-name=covid | tee covidgabungan.txt`
 
+7. cek identifier 
+`php symfony csv:digital-object-path-check --csv-column-name="identifier" /tmp/metadatacovid/objek /home/serversiknjikn1/metadatacovid/covid_identifier.csv`
+
+8. pasang image
+`php symfony digitalobject:load --link-source --path="/tmp/metadatacovid/objek/" /home/serversiknjikn1/metadatacovid/covid_identifier.csv`
