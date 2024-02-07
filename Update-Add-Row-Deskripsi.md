@@ -26,3 +26,8 @@ Excel Susulan
 
 ![image](https://github.com/habibmarzuqi/Atom/assets/23160852/27bca4ff-35ee-4dbb-b863-94410689936c)
 
+kasus lain
+1. untuk update metadata dari series, parent id pada series dikosongkan
+![image](https://github.com/habibmarzuqi/Atom/assets/99158759/3509171e-d5e7-4e60-8adb-1c39badce32e)
+
+2.  `php symfony csv:import  --index --default-parent-slug="kementerian-penerangan-ri" /atom/src/csv-import/updatekempen.csv --source-name=test1 | tee updatetest5row.txt`
