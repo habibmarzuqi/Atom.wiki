@@ -11,7 +11,7 @@ Pastikan File berupa format csv
 3. import daftar inventaris dalam format csv
 
 
-`docker exec -it 7acf6a02c114 php symfony csv:import /atom/src/csv-import/IPPHOS_ATOM_IDENTIFIER.csv --source-name=ipphos`
+`docker exec -it 7acf6a02c114 php symfony csv:import /atom/src/csv-import/IPPHOS_ATOM_IDENTIFIER.csv --source-name=ipphos  |  tee ipphos.txt` 
 
 ![image](https://github.com/habibmarzuqi/Atom/assets/23160852/5874fdad-8a05-4962-9142-b47e367206f1)
 #####  Import Objek Digital
@@ -32,7 +32,7 @@ Pastikan File berupa format csv
 5. Periksa pasangan antara lokasi objek digital dan filename
 
 
-`docker exec -it 7acf6a02c114 php symfony csv:digital-object-path-check --csv-column-name="identifier" /atom/src/uploads/padi/02ipphos /atom/src/csv_digitalObject/IPPHOS_IDENTIFIER_FILENAME.csv`
+`docker exec -it 7acf6a02c114 php symfony csv:digital-object-path-check --csv-column-name="identifier" /atom/src/uploads/padi/02ipphos /atom/src/csv_digitalObject/IPPHOS_IDENTIFIER_FILENAME.csv  |  tee ipphos.txt`
 
 ![image](https://github.com/habibmarzuqi/Atom/assets/23160852/a97e4825-25e2-4d9a-aa23-60f695c8adbf)
 
