@@ -11,7 +11,7 @@ Pastikan File berupa format csv
 3. import daftar inventaris dalam format csv
 
 
-`docker exec -it 7acf6a02c114 php symfony csv:import /atom/src/csv-import/IPPHOS_ATOM_IDENTIFIER.csv --source-name=ipphos  |  tee ipphos.txt` 
+`docker exec -it 7acf6a02c114 php symfony csv:import /atom/src/csv-import/IPPHOS_ATOM_IDENTIFIER.csv --index --source-name=ipphos  |  tee ipphos.txt` 
 
 ![image](https://github.com/habibmarzuqi/Atom/assets/23160852/5874fdad-8a05-4962-9142-b47e367206f1)
 #####  Import Objek Digital
