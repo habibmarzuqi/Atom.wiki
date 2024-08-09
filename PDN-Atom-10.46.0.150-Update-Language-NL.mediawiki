@@ -1,0 +1,21 @@
+1. Konek ke VPN Okta dan Palo alto
+Okta : @Solihin22
+Palo alto : 
+User : VPSArsipNasionalRI
+PAss : jeWx4tY6RA7GUC
+
+2. masuk `sudo su` masukkann password `ubuntu22`
+
+3. pindah ke directory `/usr/share/nginx/atom` untuk eksekusi php symfony
+
+![image](https://github.com/user-attachments/assets/c5e01156-0583-468e-aa48-a09ca2c4ae1d)
+
+4. siapkan metadata yang mau di update, hapus yang tidak terpakai
+
+![image](https://github.com/user-attachments/assets/20d07da2-91b2-4898-83aa-392029d1131e)
+
+
+5. eksekusi `php symfony csv:import /home/linux/csv/metadata_landsarchief_updatenl.csv --index  --source-name=landsarchief --update="match-and-update" --skip-unmatched --keep-digital-objects --rows-until-update | tee landsarchiefup.txt`
+
+6. 
+![image](https://github.com/user-attachments/assets/e0a645e5-b620-48e0-b873-9e2c4abaf6c1)
