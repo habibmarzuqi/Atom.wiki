@@ -7,4 +7,4 @@ PAss : jeWx4tY6RA7GUC
 2.masuk `sudo su` masukkann password `ubuntu22`
 
 3. pindah ke directory `/usr/share/nginx/atom` untuk eksekusi php symfony
-![image](https://github.com/user-attachments/assets/0ed7030e-063e-425e-a391-de75872d31f5)
+![image](https://github.com/user-attachments/assets/de6c4896-eb3d-43d5-91ef-c9e99592c38a)
