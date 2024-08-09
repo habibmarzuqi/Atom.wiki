@@ -19,3 +19,6 @@ PAss : jeWx4tY6RA7GUC
 
 6. 
 ![image](https://github.com/user-attachments/assets/e0a645e5-b620-48e0-b873-9e2c4abaf6c1)
+
+
+referensi : https://www.accesstomemory.org/en/docs/2.8/user-manual/import-export/csv-import/#csv-descriptions-update-fields
