@@ -114,3 +114,7 @@ Kode ini memastikan bahwa setiap sel di sebelah kanan URL akan menyesuaikan ting
     
 2.    ' Loop through each cell in the range containing image URLs
     For Each urlCell In ws.Range("AB5:AB45382") ' Sesuaikan range dengan range yang Anda inginkan isi dengan kolom url image, AB5 untuk 1 kolom, AB5:AB45382 untuk range
+
+3. sesuaikan kolom di excel, hide dll
+
+![image](https://github.com/user-attachments/assets/0201b087-fc3c-49a2-96bc-44311875baec)
