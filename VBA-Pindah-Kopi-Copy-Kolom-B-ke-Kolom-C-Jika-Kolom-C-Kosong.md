@@ -46,3 +46,28 @@ Sub InsertBarisDanPindahkanKolomB_keD()
 End Sub
 
 End Sub
+
+
+Sub InsertUntukPerubahanKolomC()
+    Dim ws As Worksheet
+    Dim i As Long
+    Dim lastRow As Long
+
+    Set ws = ActiveSheet
+    lastRow = ws.Cells(ws.Rows.Count, "C").End(xlUp).Row
+
+    ' Mulai dari bawah agar struktur tidak terganggu
+    For i = lastRow To 4 Step -1
+        ' Jika nilai kolom C tidak sama dengan atasnya
+        If ws.Cells(i, "C").Value <> ws.Cells(i - 1, "C").Value Then
+            ' Sisipkan baris baru sebelum baris i
+            ws.Rows(i).Insert Shift:=xlDown
+            
+            ' Masukkan nilai dari C(i) ke D(i), yaitu di baris baru
+            ws.Cells(i, "D").Value = ws.Cells(i + 1, "C").Value
+        End If
+    Next i
+
+    MsgBox "Selesai! Baris baru ditambahkan untuk perubahan nilai di kolom C."
+End Sub
+
